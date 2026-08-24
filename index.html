@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/sytle.css">
+    <title>Pokédex</title>
+</head>
+<body>
+
+    <header>
+        <h1>Pokédex</h1>
+        <p>Consulte qualquer Pokémon pelo nome ou pelo número</p>
+    </header>
+
+    <main>
+        <input type="text" id="input" placeholder="Ex: pikachu ou 25">
+        <button id="buscar">Buscar</button>
+
+        <section id="carta" style="display: none;">
+            <span id="pokemonId"></span>
+            <h2 id="nome"></h2>
+
+            <img id="imagem" src="" alt="">
+
+            <p id="tipoPokemon"></p>
+
+            <ul>
+                <li>Altura: <strong id="altura"></strong></li>
+                <li>Peso: <strong id="peso"></strong></li>
+            </ul>
+
+            <h3>Estatísticas base</h3>
+            <ul id="estrelas"></ul>
+        </section>
+    </main>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
