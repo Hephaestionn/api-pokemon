@@ -10,6 +10,10 @@ const tipoPokemon = document.getElementById('tipoPokemon');
 const altura = document.getElementById('altura');
 const peso = document.getElementById('peso');
 const estrelas = document.getElementById('estrelas');
+const limpar = document.getElementById('btnLimpar');
+const textGeral = document.getElementById('textoGeral')
+
+
 
 botaoBuscar.addEventListener('click', function () {
 
@@ -43,3 +47,16 @@ botaoBuscar.addEventListener('click', function () {
             });
     }
 });
+
+limpar.addEventListener('click', function(){
+    input.value = "";
+    pokemonId.innerHTML = "";
+    nome.innerHTML = "";
+    imagem.src = "";
+    tipoPokemon.innerHTML = "";
+    altura.innerHTML = "";
+    peso.innerHTML = "";
+    estrelas.innerHTML = "";
+    carta.style.display = "none";
+    console.clear();
+})
