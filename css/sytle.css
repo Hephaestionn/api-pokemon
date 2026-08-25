@@ -8,6 +8,7 @@ body {
 input, button {
     padding: 8px;
     font-size: 16px;
+    border-radius: 10px;
 }
 
 #imagem {
@@ -18,4 +19,11 @@ input, button {
     list-style: none;
     padding: 0;
     text-align: center;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background-color: orange;
+    
+
 }
